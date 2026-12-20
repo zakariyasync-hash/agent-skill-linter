@@ -102,6 +102,9 @@ python3 -m unittest discover -s tests -v
 python3 skills/agent-skill-linter/scripts/lint_skill.py skills/agent-skill-linter
 ```
 
+CI (GitHub Actions) runs both commands on Python 3.10 and 3.12 for
+every push and pull request.
+
 
 ## License
 

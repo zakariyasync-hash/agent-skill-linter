@@ -10,3 +10,4 @@
   2 (invalid input).
 - Unit tests covering valid skills, structural errors, secret
   detection, and invalid input.
+- CI with GitHub Actions on Python 3.10 and 3.12.
